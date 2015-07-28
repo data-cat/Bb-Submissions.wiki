@@ -1,0 +1,1 @@
+This project documents access of elements and objects related to the Blackboard Learn gradebook. 
