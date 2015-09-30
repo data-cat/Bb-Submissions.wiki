@@ -12,4 +12,5 @@ Exclusive to student action on an item ; granular information on partial submiss
 
 Protips:
 
-Attempt is granular, but not that granular Attempt Date and Last Modified Date can be misleading Non-students can create attempts on behalf of students No record of cleared attempts McGraw Hill and 3rd Party integrations (linkrefid field)
+Multiple Launches are possible
+Look for completion status = complete
