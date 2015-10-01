@@ -14,3 +14,5 @@ Protips:
 
 Multiple Launches are possible
 Look for completion status = complete
+
+![High-Level SCORM ERD](https://cloud.githubusercontent.com/assets/13541029/10230168/cbcbb3d0-6849-11e5-8a0a-0e82cafaae8c.png)
