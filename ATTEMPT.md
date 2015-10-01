@@ -14,3 +14,6 @@ Attempt Date and Last Modified Date can be misleading
 Non-students can create attempts on behalf of students
 No record of cleared attempts
 McGraw Hill and 3rd Party integrations (linkrefid field)
+
+
+![High-Level ATTEMPT ERD](https://cloud.githubusercontent.com/assets/13541029/10230854/62afb6a4-684d-11e5-8f24-dd5ec0a8b8b0.png)
