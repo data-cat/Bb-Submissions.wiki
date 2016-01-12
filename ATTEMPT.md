@@ -10,7 +10,7 @@ Exclusive to student action on an item ; granular information on partial submiss
 
 ### Protips:
 Attempt is granular, but not that granular
-Attempt Date and Last Modified Date can be misleading
+Attempt Date and Last Modified Date can be misleading - many actions that can be taken on the item will not necessarily update the last mod date; Attempt Date rolls up all actions on a forum or SCORM object to the initial attempt time.
 Non-students can create attempts on behalf of students
 No record of cleared attempts
 McGraw Hill and 3rd Party integrations (linkrefid field)
