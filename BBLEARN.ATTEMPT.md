@@ -1,4 +1,4 @@
-[link to attempt table](http://library.blackboard.com/ref/fea8bb86-1720-4b14-bb81-542d973b5338/tables/gradebook/attempt.html)
+BBLEARN.ATTEMPT : [[Bb Library Documentation](http://library.blackboard.com/ref/fea8bb86-1720-4b14-bb81-542d973b5338/tables/gradebook/attempt.html)]
 
 First stop for a lot of folks will be the ATTEMPT table. 
 
